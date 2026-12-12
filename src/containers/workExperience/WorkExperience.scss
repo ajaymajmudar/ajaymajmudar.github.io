@@ -1,7 +1,56 @@
+// .experience-cards-div {
+//   display: grid;
+//   grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+//   gap: 1rem 1rem;
+// }
+
+// .experience-heading {
+//   font-size: 56px;
+//   font-weight: 400;
+// }
+
+// .experience-container {
+//   display: flex;
+//   width: 90%;
+//   padding: 20px 10px;
+//   margin: 0px auto;
+//   margin-top: 2rem;
+// }
+
+// .experience-container > * {
+//   flex: 1;
+// }
+
+// /* Media Query */
+
+// @media (max-width: 1380px) {
+//   .experience-heading {
+//     font-size: 40px;
+//   }
+// }
+
+// @media (max-width: 768px) {
+//   .experience-heading {
+//     font-size: 30px;
+//     text-align: center;
+//   }
+// }
+
+// // @media (max-width: 768px) {
+// //   .experience-cards-div, .experience-container {
+// //     display: grid !important;
+// //   }
+// // }
+
+
+//fixed rendering with mobile issue
+/* Base Layout */
 .experience-cards-div {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); /* Columns that auto-adjust */
   gap: 1rem 1rem;
+  height: auto; /* Ensure proper height */
+  width: 100%; /* Make sure it occupies full width */
 }
 
 .experience-heading {
@@ -15,23 +64,36 @@
   padding: 20px 10px;
   margin: 0px auto;
   margin-top: 2rem;
+  height: auto; /* Ensure the container's height is flexible */
+  overflow: visible; /* Prevent clipping of content */
 }
 
 .experience-container > * {
   flex: 1;
 }
 
-/* Media Query */
-
-@media (max-width: 1380px) {
-  .experience-heading {
-    font-size: 40px;
-  }
-}
-
+/* Media Query: Small Screens (Mobile Devices) */
 @media (max-width: 768px) {
   .experience-heading {
-    font-size: 30px;
-    text-align: center;
+    font-size: 30px; /* Make font smaller for mobile */
+    text-align: center; /* Center the heading on small screens */
+  }
+
+  .experience-cards-div {
+    grid-template-columns: 1fr; /* Force grid items to stack vertically */
+    width: 100%; /* Full width */
+    display: grid; /* Ensure grid layout is used */
+    height: auto; /* Ensure no fixed height */
+    padding: 0; /* Optional: Remove padding if needed */
+  }
+
+  .experience-container {
+    display: block; /* Switch to block layout */
+    padding: 0; /* Optional: Adjust padding for mobile */
+    width: 100%; /* Ensure container width is 100% on mobile */
+    height: auto; /* Ensure no clipping or overflow */
+    margin: 0 auto; /* Optional: center the container */
+    visibility: visible !important; /* Force visibility on mobile */
+    opacity: 1 !important; /* Make sure it’s fully visible */
   }
 }

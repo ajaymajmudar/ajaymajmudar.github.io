@@ -10,7 +10,7 @@
 import emoji from "react-easy-emoji";
 import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
 import React from 'react';
-import coxLogo from './assets/images/coxlogo.png'; // Import the logo image
+import spectrumLogo from './assets/images/spectrum.jpeg'; // Import the logo image
 // Splash Screen
 
 const splashScreen = {
@@ -30,10 +30,10 @@ const greeting = {
   title: "Hi, I'm Ajay",
   subTitle: (
     <>
-      I am a Data Scientist at Cox Communications
+      I am a Senior Data Scientist at Spectrum (formerly Cox Communications)
       <img
-        src={coxLogo}
-        alt="Cox Logo"
+        src={spectrumLogo}
+        alt="Spectrum Logo"
         style={{ width: '100px', height: '100px', verticalAlign: 'middle', marginLeft: '5px' }}
       />
       <br />
@@ -41,7 +41,7 @@ const greeting = {
     </>
   ),
   resumeLink:
-    "https://drive.google.com/file/d/17F0E-tntLeA8podRIlkNfJJCFaRyJeyJ/view?usp=sharing", // Set to empty to hide the button
+    "https://drive.google.com/file/d/1hsOlgHlURwdZD01j_vN5DlOAF-DCEO9_/view?usp=sharing", // Set to empty to hide the button
   displayGreeting: true // Set false to hide this section, defaults to true
 };
 
@@ -70,7 +70,7 @@ const skillsSection = {
   //subTitle: "CRAZY FULL STACK DEVELOPER WHO WANTS TO EXPLORE EVERY TECH STACK",
   skills: [
     emoji(
-      "✅ I'm currently a Data Scientist at Cox Communications!"
+      "✅ I'm currently a Senior Data Scientist at Spectrum (formerly Cox Communications)!"
     ),
     emoji("✅ I graduated from Georgia Tech with a M.S. in Analytics/Data Science 📊."),
     emoji(
@@ -196,14 +196,18 @@ const workExperiences = {
   experience: [
 
     {
+      role: "Senior Data Scientist",
+      company: "Spectrum",
+      companylogo: require("./assets/images/spectrum.jpeg"),
+      date: "January 2025 - Present",
+      desc: "More info coming soon!"
+    },
+    {
       role: "Data Scientist II",
       company: "Cox Communications",
       companylogo: require("./assets/images/coxwide.png"),
-      date: "May 2023 - Present",
-      desc: "",
-      descBullets: [
-        "More info coming soon :)"
-      ]
+      date: "May 2023 - December 2024",
+      desc: "More info coming soon!"
     },
     {
       role: "Graduate Teaching Assistant",
@@ -252,7 +256,7 @@ const workExperiences = {
       ]
     },
     {
-      role: "Hardware Operations Intern",
+      role: "Hardware Operations Analytics Intern",
       company: "NCR Corporation",
       companylogo: require("./assets/images/ncr.png"),
       date: "June 2020 - August 2020",
